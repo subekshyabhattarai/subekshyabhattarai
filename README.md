@@ -14,7 +14,7 @@
 <p align="left">
 I am an open-source enthusiast and dedicated programmer with a passion for crafting elegant and efficient code. <br><br>
 🥂 CLI isn't boring.<br>
-🌱 Currently learning Python, NumPy.<br>
+🌱 Currently learning Html & CSS.<br>
 🎯 Goal: Design software with simplicity, clarity, and minimal dependencies.
 </p>
 
@@ -26,7 +26,7 @@ I am an open-source enthusiast and dedicated programmer with a passion for craft
     <img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white&style=for-the-badge" alt="Facebook" />
   </a>
   <a href="https://www.instagram.com/subekshya_bhattarai/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" alt="Instagram"/>
   </a>
   <a href="https://www.linkedin.com/in/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
